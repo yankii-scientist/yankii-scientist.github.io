@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" fill="none">
+  <defs>
+    <radialGradient id="halo"><stop offset="0" stop-color="#ff1f45" stop-opacity=".75"/><stop offset=".45" stop-color="#8a1fd0" stop-opacity=".35"/><stop offset="1" stop-color="#08060a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b7d"/><stop offset=".45" stop-color="#e10e35"/><stop offset="1" stop-color="#6a22d9"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".4" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#c6a6ff" stop-opacity=".18"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+    <path id="body" d="M262 86V210L168 388C152 420 174 454 210 454H390C426 454 448 420 432 388L338 210V86Z"/>
+    <clipPath id="inside"><use href="#body"/></clipPath>
+  </defs>
+  <ellipse cx="300" cy="270" rx="290" ry="250" fill="url(#halo)"/>
+  <g stroke="#c6a6ff" stroke-opacity=".35" stroke-width="1.5">
+    <ellipse cx="300" cy="300" rx="262" ry="78" transform="rotate(-18 300 300)"/>
+    <ellipse cx="300" cy="300" rx="262" ry="78" transform="rotate(18 300 300)" stroke="#ff5266"/>
+  </g>
+  <path d="M190 350Q300 310 410 350L432 388C448 420 426 454 390 454H210C174 454 152 420 168 388Z" fill="#ff1f45" filter="url(#blur)"/>
+  <use href="#body" fill="url(#glass)"/>
+  <g clip-path="url(#inside)">
+    <path d="M100 326C170 296 232 352 302 326S430 300 500 330V480H100Z" fill="url(#liquid)"/>
+    <path d="M100 326C170 296 232 352 302 326S430 300 500 330" stroke="#ffd1d8" stroke-width="3"/>
+    <g fill="#fff" fill-opacity=".55"><circle cx="252" cy="392" r="13"/><circle cx="338" cy="420" r="8"/><circle cx="358" cy="366" r="5"/><circle cx="222" cy="430" r="5"/></g>
+  </g>
+  <use href="#body" stroke="#f6f1f8" stroke-opacity=".8" stroke-width="3"/>
+  <rect x="246" y="66" width="108" height="24" rx="12" fill="#1a1024" stroke="#f6f1f8" stroke-opacity=".8" stroke-width="3"/>
+  <path d="M202 392L278 248" stroke="#fff" stroke-opacity=".45" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#ff5266"><circle cx="306" cy="250" r="9"/><circle cx="284" cy="180" r="6"/><circle cx="330" cy="40" r="14" fill="#7a2fe0"/><circle cx="286" cy="14" r="7" fill="#c6a6ff"/></g>
+</svg>
