@@ -27,14 +27,8 @@ h1,h2,h3{font-family:var(--display);font-weight:900;text-transform:uppercase;lin
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--black);padding:.6rem 1rem;z-index:20}
 .skip:focus{left:1rem;top:1rem}
 
-/* Atmosphere: black, with a few separate moss patches down the page */
-body::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
-  url(moss-b.svg) right -250px top -90px/640px no-repeat,
-  url(moss-a.svg) left -150px top 540px/660px no-repeat,
-  url(moss-b.svg) right -130px top 610px/600px no-repeat,
-  url(moss-a.svg) right -190px top 1350px/620px no-repeat,
-  url(moss-b.svg) left -280px top 1820px/640px no-repeat,
-  url(moss-a.svg) left 62% top 2080px/520px no-repeat}
+/* Background canvas (assets/bg.js), fixed behind every page so the glass can blur it */
+.bg{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;display:block}
 h1 em{font-family:var(--accent);font-weight:400;font-style:italic;text-transform:none;letter-spacing:0;background:linear-gradient(95deg,#e9ffb0,#cdee7c 55%,var(--sage));-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em .08em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 24px 60px -30px #000}
 
@@ -217,5 +211,4 @@ footer.site{border-top:1px solid rgba(255,255,255,.1);background:rgba(3,4,3,.78)
 }
 @media (max-width:820px){
   header.site .wrap,.stage .glass,.chip,.step,.note,.gcard,.empty,.closer .wrap,.find a,.check,.coda,.pill.outline,.filters select{-webkit-backdrop-filter:blur(9px) saturate(160%);backdrop-filter:blur(9px) saturate(160%)}
-  body::before{background-size:430px,460px,400px,420px,440px,360px}
 }
