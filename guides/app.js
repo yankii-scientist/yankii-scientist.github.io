@@ -25,7 +25,7 @@
     if (text != null) e.textContent = text;
     return e;
   }
-  function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
+  function safeUrl(u) { return /^(https?:\/\/|[a-z0-9-]+\/$)/i.test(u || '') ? u : ''; }
 
   function card(g) {
     var li = el('li'), c = el('article', 'gcard');

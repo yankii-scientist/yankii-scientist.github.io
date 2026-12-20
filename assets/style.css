@@ -38,7 +38,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;font-weight:500;font-size:.96rem;color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent}
 nav a:hover{color:var(--ink)}
-nav a[aria-current="page"]{color:var(--ink);border-color:var(--accent)}
+nav a[aria-current]{color:var(--ink);border-color:var(--accent)}
 .nav-cta{display:inline-flex;align-items:center;white-space:nowrap;padding:.5rem 1.1rem;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;font-size:.9rem;text-decoration:none}
 .nav-cta:hover{opacity:.85}
 @media (max-width:560px){
@@ -148,6 +148,15 @@ footer.site a{text-decoration:underline;text-underline-offset:3px}
 @media (prefers-reduced-motion:reduce){.find a:hover{transform:none}}
 .find .k{font-weight:600}
 .find .v{color:var(--muted);overflow-wrap:anywhere;text-align:right}
+
+/* Guide page */
+.guide{max-width:40rem}
+.guide h2{font:600 1.4rem/1.25 var(--font);letter-spacing:-.01em;margin:2.5rem 0 .6rem}
+.guide p{color:var(--muted);margin:0 0 .9rem}
+.guide .note p{color:var(--ink)}
+.prompt{background:var(--tint-a);border-radius:1.25rem;padding:1.2rem;margin-bottom:.9rem}
+.prompt pre{margin:0;font:400 .95rem/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
+.copy{margin-top:1rem;width:100%;min-height:2.75rem;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:600 .95rem var(--font);cursor:pointer}
 
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr}

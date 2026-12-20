@@ -8,7 +8,7 @@ Static site for GitHub Pages. Plain HTML, CSS and a little vanilla JS. No build 
 
 ## Add a guide
 
-Edit **only** `guides/guides.js`. Copy the example entry from the comment into the `window.GUIDES` array and fill it in:
+For a guide hosted elsewhere, edit **only** `guides/guides.js`. A guide hosted here also gets its own page (see `guides/resume/`), linked as `"resume/"`. Copy the example entry from the comment into the `window.GUIDES` array and fill it in:
 
 ```js
 {

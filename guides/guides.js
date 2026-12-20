@@ -3,7 +3,7 @@
   Add one object per guide inside the array, separated by commas.
   Fields: title, description, topic, tool, keyword, link
     keyword = the word people comment under the reel
-    link    = URL of the guide (or the reel it came from)
+    link    = URL of the guide (or the reel it came from); a page in this folder can be "name/"
   Filters build themselves from the topics and tools you use.
 
   Example entry (copy it into the array below and edit it):
@@ -18,5 +18,11 @@
   },
 */
 window.GUIDES = [
-  // Guides go here.
+  {
+    title: "Four checks before you send your resume",
+    description: "Four prompts to paste into Claude, or another AI chat.",
+    topic: "Careers",
+    tool: "Claude",
+    link: "resume/"
+  },
 ];
