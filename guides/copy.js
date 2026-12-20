@@ -1,6 +1,6 @@
 (function () {
   document.querySelectorAll('.prompt').forEach(function (box) {
-    var pre = box.querySelector('pre'), btn = box.querySelector('.copy'), timer;
+    var pre = box.querySelector('pre'), btn = box.querySelector('.copy'), label = btn.textContent, timer;
     function select() {
       var r = document.createRange(); r.selectNodeContents(pre);
       var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
@@ -8,7 +8,7 @@
     function done(ok) {
       btn.textContent = ok ? 'Copied' : 'Selected. Now tap Copy';
       clearTimeout(timer);
-      timer = setTimeout(function () { btn.textContent = 'Copy prompt'; }, 2500);
+      timer = setTimeout(function () { btn.textContent = label; }, 2500);
     }
     function fallback() {
       select();
