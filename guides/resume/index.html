@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08060a">
 <title>Resume: four checks | yankii_scientist</title>
 <meta name="description" content="Four prompts to paste into Claude, or another AI chat, before you send your resume.">
 <link rel="icon" href="data:,">
@@ -22,28 +23,40 @@
 </div></header>
 
 <main id="main">
-  <article class="guide wrap">
-    <div class="page-head">
+  <article class="guide">
+    <div class="page-hero"><div class="wrap">
       <h1>Four checks before you send your resume</h1>
       <p>Four prompts to paste into Claude, or another AI chat. Use <strong>one chat</strong> and go in order.</p>
       <div class="note"><p>Before you start: remove your phone number, address and other private details. Never let the AI invent a number, a title or a result.</p></div>
-    </div>
-    <h2>1. Can software read it?</h2>
+    </div></div>
+    <div class="wrap">
+    <section class="check">
+    <h2><span class="n">1</span> <span class="t">Can software read it?</span></h2>
     <p>Paste your resume as plain text, then:</p>
     <div class="prompt"><pre>Here is my resume as plain text. Tell me what hiring software would likely misread, and how to fix each problem. Don't claim to simulate any real system.</pre><button type="button" class="copy" hidden>Copy prompt</button></div>
     <p>This is a reading test only. It is not a real hiring system.</p>
-    <h2>2. Does it fit the job?</h2>
+    </section>
+    <section class="check">
+    <h2><span class="n">2</span> <span class="t">Does it fit the job?</span></h2>
     <p>Paste one real job posting, then:</p>
     <div class="prompt"><pre>Above is a job posting I want. Score how well my resume matches it out of 100, show how you got the score, and list up to five requirements I haven't shown, quoting the posting.</pre><button type="button" class="copy" hidden>Copy prompt</button></div>
     <p>Read the whole posting yourself first.</p>
-    <h2>3. Can you prove it?</h2>
+    </section>
+    <section class="check">
+    <h2><span class="n">3</span> <span class="t">Can you prove it?</span></h2>
     <div class="prompt"><pre>Rewrite my experience as: accomplished X, measured by Y, by doing Z. Ask me for any number you need. Never invent one.</pre><button type="button" class="copy" hidden>Copy prompt</button></div>
     <p>Laszlo Bock, Google's former head of People Operations, made this X, Y, Z formula well known.</p>
-    <h2>4. Can you back it up?</h2>
+    </section>
+    <section class="check">
+    <h2><span class="n">4</span> <span class="t">Can you back it up?</span></h2>
     <div class="prompt"><pre>Be the hiring manager for this job. Ask me one hard question at a time, about the claims in my resume. Score each answer out of 10 and say what cost me points.</pre><button type="button" class="copy" hidden>Copy prompt</button></div>
+    </section>
+    <section class="coda">
     <h2>One honest note</h2>
     <p>None of this promises an interview. It helps you send a clearer resume that you can defend.</p>
     <p class="credit"><em>The four-step sequence is inspired by Cindy Zhu (@cindiezhu). The prompts are written in our own words.</em></p>
+    </section>
+    </div>
   </article>
 </main>
 
