@@ -10,7 +10,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
   <a class="logo" href="index.html">yankii_scientist<span class="dot" aria-hidden="true"></span></a>
@@ -25,53 +25,58 @@
 <main id="main">
   <section class="hero">
     <div class="wrap">
-      <h1>Practical AI for people who <em>don't code.</em></h1>
-      <p class="lead">I try the tools, keep what actually works, and turn it into a guide you can follow in a few minutes.</p>
-      <div class="btns">
-        <a class="pill solid" href="guides/index.html">Browse the free guides</a>
-        <a class="pill outline" href="contact/index.html">Come find me</a>
-      </div>
-      <div class="stage" aria-hidden="true">
-        <div class="card">
-          <p class="teaser">Next reel: four checks before you send your resume.<br>Comment <b>RESUME</b> to get the guide.</p>
-        </div>
-        <div class="card unlocked">
-          <p class="t">Guide unlocked</p>
-          <p class="kw">Comment <b>RESUME</b></p>
-          <p class="sent">Sent to your DMs →</p>
+      <div>
+        <p class="hand">hi, this is yankii_scientist</p>
+        <h1>Practical AI for people who <em>don't code.</em></h1>
+        <p class="intro">Short, plain-English guides you can use today. Every one starts as a reel.</p>
+        <div class="btns">
+          <a class="pill solid" href="guides/index.html">Browse the free guides</a>
+          <a class="pill outline" href="contact/index.html">Come find me</a>
         </div>
       </div>
+      <figure class="polaroid taped">
+        <img src="assets/images/profile.jpg" width="800" height="785" alt="Person with curly dark hair and a dark cardigan standing on a city waterfront, towers and boats behind">
+        <figcaption class="sticker">tries the tools first</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="toolstrip">
+  <div class="ticker" role="group" aria-label="Topics" tabindex="0">
+    <div class="track"><ul><li>resume checks</li><li>Claude skills</li><li>job search</li><li>practical AI</li><li aria-hidden="true">resume checks</li><li aria-hidden="true">Claude skills</li><li aria-hidden="true">job search</li><li aria-hidden="true">practical AI</li><li aria-hidden="true">resume checks</li><li aria-hidden="true">Claude skills</li><li aria-hidden="true">job search</li><li aria-hidden="true">practical AI</li></ul><ul aria-hidden="true"><li aria-hidden="true">resume checks</li><li aria-hidden="true">Claude skills</li><li aria-hidden="true">job search</li><li aria-hidden="true">practical AI</li><li aria-hidden="true">resume checks</li><li aria-hidden="true">Claude skills</li><li aria-hidden="true">job search</li><li aria-hidden="true">practical AI</li><li aria-hidden="true">resume checks</li><li aria-hidden="true">Claude skills</li><li aria-hidden="true">job search</li><li aria-hidden="true">practical AI</li></ul></div>
+  </div>
+
+  <section class="picks">
     <div class="wrap">
-      <span class="label">Tools covered in the guides</span>
-      <span class="chip">Claude</span>
+      <p class="hand">start here</p>
+      <h2>Start with these free guides</h2>
+      <p class="sub">Comment the keyword under a reel, get the guide by DM, and find it here too. No sign-up, no email list.</p>
+      <ul class="grid" id="picks"></ul>
+      <a class="pill solid" href="guides/index.html">See all guides</a>
     </div>
   </section>
 
-  <section class="how">
+  <section class="about">
     <div class="wrap">
-      <div class="section-head">
-        <p class="hand">start here</p>
-        <h2>How the free guides work, start to finish.</h2>
-        <p>No sign-up, no email list. Just a comment and a DM.</p>
+      <figure class="polaroid taped close">
+        <div><img src="assets/images/profile.jpg" width="800" height="785" loading="lazy" alt="Close-up of the same waterfront photo, showing the face"></div>
+      </figure>
+      <div>
+        <p class="hand">about</p>
+        <h2>Practical AI, tried first</h2>
+        <p>I try the tools, keep what actually works, and turn it into a guide you can follow in a few minutes.</p>
       </div>
-      <ol class="steps">
-        <li><h3>Watch a reel</h3><p>Each reel on <a href="https://www.instagram.com/yankii_scientist/">@yankii_scientist</a> walks through one practical AI use.</p></li>
-        <li><h3>Comment the keyword</h3><p>Every reel has a keyword. Drop it in the comments and Instagram does the rest.</p></li>
-        <li><h3>Get the guide by DM</h3><p>It lands in your inbox, and it's also listed on the <a href="guides/index.html">free guides page</a>.</p></li>
-      </ol>
     </div>
   </section>
 
-  <section class="closer">
-    <div class="wrap">
-      <p class="hand">say hi</p>
+  <section class="hello">
+    <div class="wrap taped">
+      <p class="hand">come say hi</p>
       <h2>Come find me</h2>
       <p>Instagram is where every guide starts. That's the best place to say hi.</p>
-      <a class="pill outline" href="contact/index.html">Contact</a>
+      <div class="btns">
+        <a class="pill solid" href="https://www.instagram.com/yankii_scientist/">Follow on Instagram</a>
+        <a class="pill outline" href="contact/index.html">Contact</a>
+      </div>
     </div>
   </section>
 </main>
@@ -81,6 +86,8 @@
   <span>Find me on <a href="https://www.instagram.com/yankii_scientist/">Instagram</a></span>
   <nav aria-label="Footer"><a href="guides/index.html">Free guides</a><a href="contact/index.html">Contact</a></nav>
 </div></footer>
+<script src="guides/guides.js"></script>
+<script src="home.js"></script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
