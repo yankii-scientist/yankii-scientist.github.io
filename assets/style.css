@@ -70,7 +70,6 @@ header.site nav a[aria-current]::after{content:"";position:absolute;left:0;right
 .callout,.note,.full blockquote{margin:1rem 0 0;padding:1rem 1.15rem;background:var(--tint);border-left:4px solid var(--coral);border-radius:.75rem}
 .callout.blush,.note{background:var(--blush)}
 .callout>p,.page-hero .callout>p:not([class]),.page-hero .note>p{margin:0;color:var(--ink)}
-.callout>p+p,.page-hero .callout>p+p:not([class]){margin-top:.75rem}
 
 /* Page titles */
 .page-hero{padding-block:2.5rem 2rem}
