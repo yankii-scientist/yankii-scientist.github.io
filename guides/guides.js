@@ -20,7 +20,7 @@
 window.GUIDES = [
   {
     title: "Four checks before you send your resume",
-    description: "Four Claude skills to copy, the research behind them and a full worked example.",
+    description: "Four Claude skills to copy and the research behind them.",
     topic: "Careers",
     tool: "Claude",
     link: "resume/"
