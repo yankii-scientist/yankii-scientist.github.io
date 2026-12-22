@@ -135,6 +135,31 @@ h2{font-size:1.6rem;margin:0 0 1rem;padding-left:.85rem;border-left:4px solid va
 .full ol li{position:relative;counter-increment:step;margin:0 0 .65rem;padding:1rem 1.15rem 1rem 3.25rem;background:var(--card);border:1px solid var(--line);border-radius:.85rem;box-shadow:0 8px 20px -16px rgba(51,46,41,.45);color:var(--muted)}
 .full ol li::before{content:counter(step);position:absolute;left:1.2rem;top:.85rem;font:italic 700 1.25rem/1.4 var(--serif);color:var(--coral-ink)}
 
+/* Guide extras: how-we-checked notes, sample replies, tip cards, questions, sources */
+.checked{margin:1.25rem 0 0}
+.checked p.hand{padding:0;margin-bottom:.5rem}
+.full section .checked p:not(.hand){margin:0;font-size:.9rem;color:var(--ink)}
+.full blockquote.sample-reply{margin:0 0 1rem;background:var(--card);border:1px dashed var(--coral)}
+.full .tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;list-style:none;margin:0;padding:0}
+.tips{counter-reset:tip}
+.tips li{counter-increment:tip;padding:1.1rem 1.15rem;background:var(--tint);border-radius:.85rem}
+.full .tips h3{font-size:1.05rem;margin:0 0 .35rem}
+.tips h3::before{content:counter(tip) ". ";color:var(--coral-ink)}
+.full .tips p{margin:0;font-size:.93rem}
+details{margin-bottom:.6rem;background:var(--card);border:1px solid var(--line);border-radius:.85rem}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:2.75rem;padding:.6rem 1rem;font-weight:500;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 1.25rem var(--serif);color:var(--coral-ink)}
+details[open] summary::after{content:"\2013"}
+.full section details p{margin:0;padding:0 1rem 1rem}
+.full ul.sources{list-style:none;margin:0;padding:0;font-size:.95rem}
+.sources a{display:inline-block;padding:.15rem 0}
+@media print{
+  header.site,.copy{display:none}
+  details::details-content{content-visibility:visible;display:block}
+  .prompt pre{max-height:none;-webkit-mask-image:none;mask-image:none}
+}
+
 /* Footer */
 footer.site{background:var(--brown);color:var(--sand);padding:2.25rem 0 2rem;font:.95rem/1.6 var(--note);text-align:center}
 footer.site .wrap{display:flex;flex-direction:column;align-items:center;gap:.35rem}
@@ -207,6 +232,7 @@ footer.site :focus-visible{outline-color:#efac92}
   header.site nav,header.site nav ul{width:100%}
   header.site nav ul{justify-content:space-between}
   .jump ul{columns:1}
+  .full .tips{grid-template-columns:minmax(0,1fr)}
   .grid{grid-template-columns:minmax(0,1fr)}
   .filters{display:grid;grid-template-columns:auto minmax(0,1fr)}
   .filters select{margin:0}
