@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#faf7f2">
-<title>Resume: four checks | yankii_scientist</title>
-<meta name="description" content="Four checks before you send your resume: Claude skills to copy, and the research behind them.">
+<title>Resume: Scanner, Recruiter, Editor, Interviewer | yankii_scientist</title>
+<meta name="description" content="Scanner, Recruiter, Editor and Interviewer: four Claude skills to copy before you send your resume, and the research behind them.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,10 +28,10 @@
       <a class="back" href="../../guides/index.html">Free guides</a>
       <p class="tags"><span class="tag">Careers</span><span class="tag tool">Claude</span></p>
       <h1>Four checks before you send <em>your resume</em></h1>
-      <p class="callout">Most resume advice tells you to "beat the robot". That is the wrong target. Your application passes through a form, a search and filter system, and then a person. This guide gives you one check for each way it can go wrong, ending with whether you can defend what you wrote.</p>
+      <p class="callout">Most resume advice tells you to "beat the robot". That is the wrong target. Your application passes through a form, a search and filter system, and then a person. Four jobs to give your AI: Scanner, Recruiter, Editor and Interviewer.</p>
     </div></div>
     <div class="wrap">
-    <nav class="jump" aria-label="On this page"><ul><li><a href="#who-for">Who this guide is for</a></li><li><a href="#filtered">Where applications get filtered</a></li><li><a href="#basics">Resume basics before you run the checks</a></li><li><a href="#before">Before you start</a></li><li><a href="#install">Install the four as Claude skills (once)</a></li><li><a href="#check-1">Check 1: can it be read?</a></li><li><a href="#check-2">Check 2: does it fit this job?</a></li><li><a href="#check-3">Check 3: can you prove it?</a></li><li><a href="#check-4">Check 4: can you back it up?</a></li><li><a href="#using">Using the checks, from application to interview</a></li><li><a href="#prompt-or-skill">One-time prompt or saved skill?</a></li><li><a href="#results">How to read each check's result</a></li><li><a href="#tailoring">Tailoring for each listing in about ten minutes</a></li><li><a href="#claim-sheet">Your one-page claim sheet</a></li><li><a href="#interview">Using it for your interview</a></li><li><a href="#wrong">When it goes wrong</a></li><li><a href="#mistakes">Common mistakes these checks catch</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#questions">Questions people ask</a></li><li><a href="#sources">Sources</a></li></ul></nav>
+    <nav class="jump" aria-label="On this page"><ul><li><a href="#who-for">Who this guide is for</a></li><li><a href="#filtered">Where applications get filtered</a></li><li><a href="#basics">Resume basics before you run the checks</a></li><li><a href="#before">Before you start</a></li><li><a href="#install">Install the four as Claude skills (once)</a></li><li><a href="#check-1">1. The Scanner: can it be read?</a></li><li><a href="#check-2">2. The Recruiter: does it fit this job?</a></li><li><a href="#check-3">3. The Editor: can you prove it?</a></li><li><a href="#check-4">4. The Interviewer: can you back it up?</a></li><li><a href="#using">Using the checks, from application to interview</a></li><li><a href="#prompt-or-skill">One-time prompt or saved skill?</a></li><li><a href="#results">How to read each check's result</a></li><li><a href="#tailoring">Tailoring for each listing in about ten minutes</a></li><li><a href="#claim-sheet">Your one-page claim sheet</a></li><li><a href="#interview">Using it for your interview</a></li><li><a href="#wrong">When it goes wrong</a></li><li><a href="#mistakes">Common mistakes these checks catch</a></li><li><a href="#tips">Quick tips</a></li><li><a href="#questions">Questions people ask</a></li><li><a href="#sources">Sources</a></li></ul></nav>
     <section id="who-for">
     <p class="hand">before anything</p>
     <h2>Who this guide is for</h2>
@@ -72,25 +72,26 @@
     <section id="before">
     <p class="hand">before you begin</p>
     <h2>Before you start</h2>
-    <ol><li><strong>The paste test (two minutes).</strong> Open the file you actually send. Select all, copy, and paste into a plain text editor. What you see is roughly what software has to work with. Keep that messy version for check 1.</li><li><strong>Remove</strong> your address and anything private. Swap your phone and email for dummies if you like.</li><li><strong>Answer form questions carefully.</strong> No resume edit fixes a wrong answer about work rights or a required licence.</li><li><strong>Use one chat</strong> for all four checks. Start a new chat for each new job.</li></ol>
+    <ol><li><strong>The paste test (two minutes).</strong> Open the file you actually send. Select all, copy, and paste into a plain text editor. What you see is roughly what software has to work with. Keep that messy version for the Scanner.</li><li><strong>Remove</strong> your address and anything private. Swap your phone and email for dummies if you like.</li><li><strong>Answer form questions carefully.</strong> No resume edit fixes a wrong answer about work rights or a required licence.</li><li><strong>Use one chat</strong> for all four checks. Start a new chat for each new job.</li></ol>
     </section>
     <section id="install">
     <p class="hand">do this once</p>
     <h2>Install the four as Claude skills (once)</h2>
     <p>You can simply paste each block into a chat. To save them:</p>
-    <ol><li>In Claude, turn on <strong>Code execution and file creation</strong> under Settings, then Capabilities.</li><li>For each block, make a folder named exactly like its <code>name</code> line, for example <code>resume-read-check</code>, and save the whole block inside it as <code>SKILL.md</code>.</li><li>Zip the folder itself, so the folder is at the top of the zip.</li><li>Go to <strong>Customize, then Skills</strong>, add, and upload the zip. Menu wording changes; see <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude's help page</a>.</li><li>In Claude Code, put the folders in <code>~/.claude/skills/</code> instead.</li></ol>
-    <p>Then just ask: "do a read check", "does my resume fit this job?", "help me quantify my bullets", "interview me".</p>
+    <ol><li>In Claude, turn on <strong>Code execution and file creation</strong> under Settings, then Capabilities.</li><li>For each block, make a folder named exactly like its <code>name</code> line, for example <code>resume-scanner</code>, and save the whole block inside it as <code>SKILL.md</code>.</li><li>Zip the folder itself, so the folder is at the top of the zip.</li><li>Go to <strong>Customize, then Skills</strong>, add, and upload the zip. Menu wording changes; see <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude's help page</a>.</li><li>In Claude Code, put the folders in <code>~/.claude/skills/</code> instead.</li></ol>
+    <p>Then just ask: "do a read check", "does my resume fit this job?", "help me quantify my bullets", "interview me", "scan my resume", "be the recruiter", "be the editor" or "be the interviewer". If you already installed the earlier versions, delete the old copies.</p>
     </section>
     <section id="check-1">
-    <p class="hand">check one</p>
-    <h2>Check 1: can it be read?</h2>
+    <p class="hand">the Scanner</p>
+    <h2>1. The Scanner: can it be read?</h2>
     <p>Paste the <strong>messy</strong> copy from the paste test.</p>
-    <div class="prompt"><div class="file">resume-read-check</div><pre tabindex="0">---
-name: resume-read-check
-description: Check whether hiring software and a skimming recruiter can read a resume. Use when someone pastes resume text and asks for a read check or if it is ATS-friendly.
+    <div class="prompt"><div class="file">resume-scanner</div><pre tabindex="0">---
+name: resume-scanner
+description: The Scanner. Check whether hiring software and a skimming recruiter can read a resume. Use when someone pastes resume text and asks to scan it, asks for a read check or if it is ATS-friendly.
 ---
 
-# Check 1: can it be read?
+# 1. The Scanner: can it be read?
+You are the scanner. You see only flat text, the way a form that fills itself in from an uploaded resume would. You are not a real hiring system, and you say so in one line before the results.
 
 ## Inputs
 - The resume, copied from the finished file and pasted as plain text (do not tidy it first).
@@ -111,18 +112,19 @@ If either is missing, ask for it and wait.
 **Fix first** (at most three, in order)
 
 Then ask: "Paste the fixed version, or say continue."</pre><button type="button" class="copy" hidden>Copy skill</button></div>
-    <p><strong>Which file to send:</strong> for online application forms, a single-column .docx or PDF with your contact details in the body of the page, not in the header. Then run this check once more on the fixed file.</p>
+    <p><strong>Which file to send:</strong> for online application forms, a single-column .docx or PDF with your contact details in the body of the page, not in the header. Then run the Scanner once more on the fixed file.</p>
     </section>
     <section id="check-2">
-    <p class="hand">check two</p>
-    <h2>Check 2: does it fit this job?</h2>
-    <p>Paste the whole posting. Read it yourself first. This check gives no score out of 100: a chatbot's number looks precise and no employer sees it. Gates and gaps are what you can act on.</p>
-    <div class="prompt"><div class="file">resume-match-check</div><pre tabindex="0">---
-name: resume-match-check
-description: Compare a resume with one job posting, requirement by requirement, with quoted evidence. Use when someone asks if their resume fits a job or what is missing.
+    <p class="hand">the Recruiter</p>
+    <h2>2. The Recruiter: does it fit this job?</h2>
+    <p>Paste the whole posting. Read it yourself first. The Recruiter gives no score out of 100: a chatbot's number looks precise and no employer sees it. Gates and gaps are what you can act on.</p>
+    <div class="prompt"><div class="file">resume-recruiter</div><pre tabindex="0">---
+name: resume-recruiter
+description: The Recruiter. Compare a resume with one job posting, requirement by requirement, with quoted evidence. Use when someone asks for the recruiter, asks if their resume fits a job or what is missing.
 ---
 
-# Check 2: does it fit this job?
+# 2. The Recruiter: does it fit this job?
+You are the recruiter screening applications for this one job. Judge me only against this posting and only on what my resume says.
 
 ## Inputs
 - One full job posting, pasted as text.
@@ -145,15 +147,16 @@ If either is missing, ask for it and wait.
     <p>If it reports a work gap, decide how you will explain it in one honest line. Do not stretch dates.</p>
     </section>
     <section id="check-3">
-    <p class="hand">check three</p>
-    <h2>Check 3: can you prove it?</h2>
+    <p class="hand">the Editor</p>
+    <h2>3. The Editor: can you prove it?</h2>
     <p>The shape comes from Laszlo Bock, Google's former head of People Operations: <a href="https://www.linkedin.com/pulse/20140929001534-24454816-my-personal-formula-for-a-better-resume">"Accomplished X as measured by Y by doing Z"</a>. The addition here is the <strong>claim sheet</strong>: every fact, where it came from, and how you would show it.</p>
-    <div class="prompt"><div class="file">resume-proof-check</div><pre tabindex="0">---
-name: resume-proof-check
-description: Rewrite resume bullets as results with evidence, without inventing anything, and keep a claim sheet. Use when someone asks to improve or quantify experience bullets.
+    <div class="prompt"><div class="file">resume-editor</div><pre tabindex="0">---
+name: resume-editor
+description: The Editor. Rewrite resume bullets as results with evidence, without inventing anything, and keep a claim sheet. Use when someone asks for the editor or asks to improve or quantify experience bullets.
 ---
 
-# Check 3: can you prove it?
+# 3. The Editor: can you prove it?
+You are the editor. You make my bullets clearer and stronger, and you add nothing I did not tell you.
 
 ## Inputs
 - The resume and the job posting (use this chat).
@@ -175,20 +178,20 @@ After my answers:
 **Left out** (anything I mentioned that you could not honestly use)</pre><button type="button" class="copy" hidden>Copy skill</button></div>
     </section>
     <section id="check-4">
-    <p class="hand">check four</p>
-    <h2>Check 4: can you back it up?</h2>
-    <div class="prompt"><div class="file">resume-defend-check</div><pre tabindex="0">---
-name: resume-defend-check
-description: Mock interview that tests the claims on a resume one question at a time. Use when someone asks to be interviewed or to check they can back up their resume.
+    <p class="hand">the Interviewer</p>
+    <h2>4. The Interviewer: can you back it up?</h2>
+    <div class="prompt"><div class="file">resume-interviewer</div><pre tabindex="0">---
+name: resume-interviewer
+description: The Interviewer. Mock interview that tests the claims on a resume one question at a time. Use when someone asks to be interviewed or to check they can back up their resume.
 ---
 
-# Check 4: can you back it up?
+# 4. The Interviewer: can you back it up?
 
 ## Inputs
 - The job posting, the rewritten bullets and the claim sheet (use this chat).
 
 ## Steps
-1. You are the hiring manager for this job. Be polite and hard to satisfy.
+1. You are the interviewer: the hiring manager for this job. Be polite and hard to satisfy.
 2. Ask ONE question and stop. Start with the softest or biggest claim on the claim sheet, then a gate or gap, then a situation from the posting.
 3. After each answer give: score out of 10 on four parts (my own part 0-3, specifics 0-3, how I know the result 0-2, answered the question 0-2), the words that lost points, and one follow-up question a real interviewer would ask.
 4. If my answer contradicts a bullet or claims more than I told you, say so and tell me to change the bullet or the answer.
@@ -198,30 +201,31 @@ description: Mock interview that tests the claims on a resume one question at a 
 ## Verdict
 **Keep** (claims I defended) / **Soften** (with the softer wording) / **Cut**
 **Practise these two**</pre><button type="button" class="copy" hidden>Copy skill</button></div>
+    <aside class="callout blush checked"><p class="hand">how we checked this</p><p>We tested these four prompts on 2026-12-24 in a plain chat with Claude Sonnet 5.6, using a made-up resume and job posting (a front desk team lead at an invented physio clinic).</p><p>The Scanner found the missing phone number and the merged columns in 4 of 4 full runs. The Recruiter split off the must-haves, quoted the resume and gave no score. The must-have results were the same in 6 of 6 fit runs; one run rated one other requirement lower. In 6 of 6 fit runs it caught a line in the job ad aimed at AI. The Editor asked for facts first, made a claim sheet and invented no numbers in 4 of 4 full runs. The Interviewer asked one question at a time, scored out of 10 and flagged overselling in 4 of 4 full runs, with one obvious false claim. Saved as skills under the new names, they loaded from a plain request for 8 of 8 phrases, in Claude Code only.</p><p><strong>Not tested:</strong> upload in the Claude app, the Free plan, other AI chats, a real resume or a real file paste, a full five-question interview, or subtle exaggerations. One lenient call to know about: "helped with the move to a new booking system" counted as booking-software experience.</p></aside>
     </section>
     <section id="using">
     <p class="hand">one job, start to finish</p>
     <h2>Using the checks, from application to interview</h2>
     <p>Here is the whole run for one job. The example person, "Sam Ortiz", and the job, a front desk role at "Northgate Dental", are <strong>made up</strong>. The replies shown are short samples we wrote to show the shape. They are not real AI output, and yours will look different.</p>
     <p>Open one chat and stay in it from step 1 to step 4.</p>
-    <h3>Step 1: read check</h3>
+    <h3>Step 1: the Scanner</h3>
     <p><strong>Paste:</strong> the messy text from the paste test, and the job title.</p>
     <p><strong>Expect:</strong> a table of your details, a list of broken text and at most three fixes.</p>
     <blockquote class="sample-reply"><p>Sample: "Phone: MISSING. It may be in the page header."</p></blockquote>
     <p><strong>Do:</strong> fix the file itself, not the text in the chat. Copy it again and re-run.</p>
-    <h3>Step 2: fit check</h3>
+    <h3>Step 2: the Recruiter</h3>
     <p><strong>Paste:</strong> the whole job posting.</p>
     <p><strong>Expect:</strong> the must-haves, the other requirements and up to five questions for you.</p>
     <blockquote class="sample-reply"><p>Sample: "Booking software: UNKNOWN. You list it under skills, but no job shows you using it. Have you used it at work?"</p></blockquote>
     <p><strong>Do:</strong> answer with facts. "Yes, every shift at the gym front desk for two years" is useful. "I'm great with computers" is not. If the answer is no, say no.</p>
-    <h3>Step 3: proof check</h3>
+    <h3>Step 3: the Editor</h3>
     <p><strong>Paste:</strong> nothing new. Ask: "Rewrite my top five bullets for this job."</p>
     <p><strong>Expect:</strong> questions first, then new bullets and a claim sheet.</p>
     <blockquote class="sample-reply"><p>Sample question: "You wrote 'handled bookings'. About how many a day, and how do you know?"</p></blockquote>
     <p>Sam answers: "About 30. I saw the day's list each morning."</p>
     <blockquote class="sample-reply"><p>Sample bullet: "Booked about 30 appointments a day by phone and in person."</p></blockquote>
     <p><strong>Do:</strong> read each bullet and ask, "Could I explain this to the person who was there?" If not, soften it or cut it. Paste the good bullets into your resume, then run step 1 once more on the finished file.</p>
-    <h3>Step 4: practice interview</h3>
+    <h3>Step 4: the Interviewer</h3>
     <p><strong>Say:</strong> "Interview me."</p>
     <p><strong>Expect:</strong> one question at a time, a score and a follow-up.</p>
     <blockquote class="sample-reply"><p>Sample: "You said about 30 bookings a day. Tell me about a day when two people wanted the same time."</p></blockquote>
@@ -241,7 +245,7 @@ description: Mock interview that tests the claims on a resume one question at a 
     <p class="hand">reading the replies</p>
     <h2>How to read each check's result</h2>
     <p>An AI will always find something to improve. You do not have to fix all of it. Fix what changes whether someone can read you, match you or believe you.</p>
-    <table><thead><tr><th scope="col">Check</th><th scope="col">A good result looks like</th><th scope="col">Fix first</th><th scope="col">Stop when</th></tr></thead><tbody><tr><td data-label="Check">1. Can it be read?</td><td data-label="A good result looks like">Name, email, phone, job titles, employers and dates all marked CLEAR</td><td data-label="Fix first">Anything MISSING, then DOUBTFUL</td><td data-label="Stop when">The fields are clear and nothing is jumbled</td></tr><tr><td data-label="Check">2. Does it fit?</td><td data-label="A good result looks like">Every gate marked MET</td><td data-label="Fix first">NOT MET and UNKNOWN gates, then ABSENT items you have really done</td><td data-label="Stop when">What is left is something you have not done</td></tr><tr><td data-label="Check">3. Can you prove it?</td><td data-label="A good result looks like">Every row on the claim sheet is something you can explain</td><td data-label="Fix first">Rows marked "remove", then "soft"</td><td data-label="Stop when">Your top five bullets are true and clear</td></tr><tr><td data-label="Check">4. Can you back it up?</td><td data-label="A good result looks like">You can answer follow-up questions without changing your story</td><td data-label="Fix first">Claims marked "Cut", then "Soften"</td><td data-label="Stop when">You have practised your two weakest answers</td></tr></tbody></table>
+    <table><thead><tr><th scope="col">Check</th><th scope="col">A good result looks like</th><th scope="col">Fix first</th><th scope="col">Stop when</th></tr></thead><tbody><tr><td data-label="Check">1. The Scanner</td><td data-label="A good result looks like">Name, email, phone, job titles, employers and dates all marked CLEAR</td><td data-label="Fix first">Anything MISSING, then DOUBTFUL</td><td data-label="Stop when">The fields are clear and nothing is jumbled</td></tr><tr><td data-label="Check">2. The Recruiter</td><td data-label="A good result looks like">Every gate marked MET</td><td data-label="Fix first">NOT MET and UNKNOWN gates, then ABSENT items you have really done</td><td data-label="Stop when">What is left is something you have not done</td></tr><tr><td data-label="Check">3. The Editor</td><td data-label="A good result looks like">Every row on the claim sheet is something you can explain</td><td data-label="Fix first">Rows marked "remove", then "soft"</td><td data-label="Stop when">Your top five bullets are true and clear</td></tr><tr><td data-label="Check">4. The Interviewer</td><td data-label="A good result looks like">You can answer follow-up questions without changing your story</td><td data-label="Fix first">Claims marked "Cut", then "Soften"</td><td data-label="Stop when">You have practised your two weakest answers</td></tr></tbody></table>
     <p><strong>Three things to know:</strong></p>
     <ul><li><strong>NOT MET on a gate is important.</strong> A gate is something the posting says you must have. If it is a licence or a right to work and you do not have it, rewording will not help. Decide whether to apply anyway, or spend the time on a better fit.</li><li><strong>[no number] is fine.</strong> A clear bullet without a figure beats a figure you cannot explain.</li><li><strong>If the AI gets something wrong, say so.</strong> Type "That is not right. Here is what happened:" and tell it. Then check its new answer too.</li></ul>
     <aside class="callout blush checked"><p class="hand">how we checked this</p><p>The labels (CLEAR, MET, ABSENT and so on) match the four prompts in this guide. The "stop when" rules are our own advice and have not been tested with real applicants.</p></aside>
@@ -253,14 +257,14 @@ description: Mock interview that tests the claims on a resume one question at a 
     <p><strong>Keep a master file.</strong> This is one long private document with every job, project and bullet you have ever written, plus your claim sheet. MIT calls it a <a href="https://capd.mit.edu/resources/resumes/">master resume</a>. You never send it. You copy from it.</p>
     <table class="labelled"><thead><tr><th scope="col">Keep in the master file</th><th scope="col">Change for each job</th></tr></thead><tbody><tr><td data-label="Keep in the master file">All jobs, dates and courses</td><td data-label="Change for each job">The summary line, if you use one</td></tr><tr><td data-label="Keep in the master file">Every bullet you can back up</td><td data-label="Change for each job">Which bullets appear, and their order</td></tr><tr><td data-label="Keep in the master file">All your skills and tools</td><td data-label="Change for each job">Which skills you list first</td></tr><tr><td data-label="Keep in the master file">Numbers and where they came from</td><td data-label="Change for each job">Words for the same thing, matched to the posting</td></tr></tbody></table>
     <p><strong>Your ten minutes:</strong></p>
-    <ol><li><strong>Copy</strong> your last good version and rename it for the new job.</li><li><strong>Start a new chat.</strong> Paste the new posting and your resume.</li><li><strong>Run check 2.</strong> Look at the gates first. If you miss a hard requirement, stop and decide whether to go on.</li><li><strong>Swap</strong> in bullets from your master file that match what the posting asks.</li><li><strong>Use their words where they are true.</strong> If they say "client support" and you wrote "helped customers", change it. Recruiters can search resumes for words, and in one Greenhouse screen <a href="https://support.greenhouse.io/hc/en-us/articles/27104809835291-Talent-Filtering">the word has to match exactly</a>.</li><li><strong>Run check 1</strong> on the finished file, and save it.</li></ol>
-    <p>Got an interview? Go back to that chat, or paste the posting, resume and claim sheet into a new one, and run checks 3 and 4.</p>
-    <aside class="callout blush checked"><p class="hand">how we checked this</p><p>The ten minutes is our estimate, not timed. Greenhouse's exact-match rule is for its "talent filtering" step; other tools may match related words. Adding a word you cannot back up will show in check 4 or the interview.</p></aside>
+    <ol><li><strong>Copy</strong> your last good version and rename it for the new job.</li><li><strong>Start a new chat.</strong> Paste the new posting and your resume.</li><li><strong>Run the Recruiter.</strong> Look at the gates first. If you miss a hard requirement, stop and decide whether to go on.</li><li><strong>Swap</strong> in bullets from your master file that match what the posting asks.</li><li><strong>Use their words where they are true.</strong> If they say "client support" and you wrote "helped customers", change it. Recruiters can search resumes for words, and in one Greenhouse screen <a href="https://support.greenhouse.io/hc/en-us/articles/27104809835291-Talent-Filtering">the word has to match exactly</a>.</li><li><strong>Run the Scanner</strong> on the finished file, and save it.</li></ol>
+    <p>Got an interview? Go back to that chat, or paste the posting, resume and claim sheet into a new one, and run the Editor and the Interviewer.</p>
+    <aside class="callout blush checked"><p class="hand">how we checked this</p><p>The ten minutes is our estimate, not timed. Greenhouse's exact-match rule is for its "talent filtering" step; other tools may match related words. Adding a word you cannot back up will show in the Interviewer or the interview.</p></aside>
     </section>
     <section id="claim-sheet">
     <p class="hand">keep this one</p>
     <h2>Your one-page claim sheet</h2>
-    <p>Keep this from check 3 and fill the last column after check 4. Read it the night before.</p>
+    <p>Keep this from the Editor and fill the last column after the Interviewer. Read it the night before.</p>
     <table class="labelled"><thead><tr><th scope="col">Claim</th><th scope="col">How I would show it</th><th scope="col">Solid or soft</th><th scope="col">After the mock: keep, soften, cut</th></tr></thead><tbody><tr><td data-label="Claim"></td><td data-label="How I would show it"></td><td data-label="Solid or soft"></td><td data-label="After the mock: keep, soften, cut"></td></tr></tbody></table>
     </section>
     <section id="interview">
@@ -270,10 +274,10 @@ description: Mock interview that tests the claims on a resume one question at a 
     <h3>Turn claims into spoken answers</h3>
     <p>Pick the three claims that matter most for this job. For each, write four short notes:</p>
     <table><thead><tr><th scope="col">Part</th><th scope="col">Ask yourself</th><th scope="col">Sam's made-up notes</th></tr></thead><tbody><tr><td data-label="Part">Situation</td><td data-label="Ask yourself">Where was this?</td><td data-label="Sam&#x27;s made-up notes">Gym front desk, busy evenings</td></tr><tr><td data-label="Part">What you did</td><td data-label="Ask yourself">What did <em>you</em> do?</td><td data-label="Sam&#x27;s made-up notes">Booked classes, moved clashes, rang people back</td></tr><tr><td data-label="Part">Result</td><td data-label="Ask yourself">What changed, or what was the scale?</td><td data-label="Sam&#x27;s made-up notes">About 30 bookings a day</td></tr><tr><td data-label="Part">How you know</td><td data-label="Ask yourself">How could you check it?</td><td data-label="Sam&#x27;s made-up notes">The day's list each morning</td></tr></tbody></table>
-    <p>This is close to the STAR method (situation, task, action, result). MIT's career office suggests <a href="https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/">spending most of the answer on your own actions</a>. We add "how you know" because check 4 asks for it.</p>
+    <p>This is close to the STAR method (situation, task, action, result). MIT's career office suggests <a href="https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/">spending most of the answer on your own actions</a>. We add "how you know" because the Interviewer asks for it.</p>
     <p>Keep notes, not a script. A memorised speech falls apart when the question changes.</p>
     <h3>The night before</h3>
-    <ol><li>Read the posting, your resume and the claim sheet.</li><li>Start check 4 again. Paste all three if it is a new chat.</li><li>Answer five questions out loud.</li><li>Redo your two weakest answers.</li><li>Write two questions to ask them, for example "What does a good first month look like?"</li><li>Check the time, the place or the video link.</li></ol>
+    <ol><li>Read the posting, your resume and the claim sheet.</li><li>Start the Interviewer again. Paste all three if it is a new chat.</li><li>Answer five questions out loud.</li><li>Redo your two weakest answers.</li><li>Write two questions to ask them, for example "What does a good first month look like?"</li><li>Check the time, the place or the video link.</li></ol>
     <h3>The morning of</h3>
     <ol><li>Say your three stories out loud once each. Aim for about a minute or two each.</li><li>Read the posting's must-haves one more time.</li><li>Stop practising. Take your resume, a pen and paper.</li></ol>
     <p><a href="https://www.jobbank.gc.ca/findajob/resources/prepare-for-interview">Job Bank</a> advises rehearsing likely answers, bringing copies of your resume and preparing questions to ask.</p>
@@ -299,7 +303,7 @@ description: Mock interview that tests the claims on a resume one question at a 
     <p class="hand">check for these</p>
     <h2>Common mistakes these checks catch</h2>
     <p>The examples are made up.</p>
-    <table><thead><tr><th scope="col">Mistake</th><th scope="col">Plain fix</th></tr></thead><tbody><tr><td data-label="Mistake">Two columns that paste as a jumble</td><td data-label="Plain fix">Move to one column and repeat the paste test</td></tr><tr><td data-label="Mistake">Phone or email in the page header</td><td data-label="Plain fix">Move it into the body of the page</td></tr><tr><td data-label="Mistake">A skill only in the skills list ("Excel")</td><td data-label="Plain fix">Add one line under a job showing how you used it</td></tr><tr><td data-label="Mistake">Duties, not results ("Responsible for stock")</td><td data-label="Plain fix">Say what you did and what happened: "Counted stock weekly and reordered low items"</td></tr><tr><td data-label="Mistake">Numbers you guessed ("cut costs 30%")</td><td data-label="Plain fix">Use the real figure, say "about" if it is rough, or drop it</td></tr><tr><td data-label="Mistake">Claiming the lead when you helped ("Led the project")</td><td data-label="Plain fix">Say your part: "Helped plan the move; packed and labelled stock"</td></tr><tr><td data-label="Mistake">Dates in different styles, or unexplained breaks</td><td data-label="Plain fix">Pick one style. Prepare one honest sentence about any long break</td></tr><tr><td data-label="Mistake">The same resume for every job</td><td data-label="Plain fix">Re-run check 2 and move the matching bullets to the top</td></tr><tr><td data-label="Mistake">Spelling slips</td><td data-label="Plain fix">Read it aloud, then ask a friend to read it</td></tr></tbody></table>
+    <table><thead><tr><th scope="col">Mistake</th><th scope="col">Plain fix</th></tr></thead><tbody><tr><td data-label="Mistake">Two columns that paste as a jumble</td><td data-label="Plain fix">Move to one column and repeat the paste test</td></tr><tr><td data-label="Mistake">Phone or email in the page header</td><td data-label="Plain fix">Move it into the body of the page</td></tr><tr><td data-label="Mistake">A skill only in the skills list ("Excel")</td><td data-label="Plain fix">Add one line under a job showing how you used it</td></tr><tr><td data-label="Mistake">Duties, not results ("Responsible for stock")</td><td data-label="Plain fix">Say what you did and what happened: "Counted stock weekly and reordered low items"</td></tr><tr><td data-label="Mistake">Numbers you guessed ("cut costs 30%")</td><td data-label="Plain fix">Use the real figure, say "about" if it is rough, or drop it</td></tr><tr><td data-label="Mistake">Claiming the lead when you helped ("Led the project")</td><td data-label="Plain fix">Say your part: "Helped plan the move; packed and labelled stock"</td></tr><tr><td data-label="Mistake">Dates in different styles, or unexplained breaks</td><td data-label="Plain fix">Pick one style. Prepare one honest sentence about any long break</td></tr><tr><td data-label="Mistake">The same resume for every job</td><td data-label="Plain fix">Re-run the Recruiter and move the matching bullets to the top</td></tr><tr><td data-label="Mistake">Spelling slips</td><td data-label="Plain fix">Read it aloud, then ask a friend to read it</td></tr></tbody></table>
     <p>Spelling is worth the extra minute. In an <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10075394/">experiment with 445 recruiters</a>, resumes with spelling errors got a lower chance of an interview than error-free ones. Even a few errors counted.</p>
     <aside class="callout blush checked"><p class="hand">how we checked this</p><p>The spelling study's abstract was read on 2026-12-21 via Europe PMC (the journal page shows a browser check to scripts). It was a made-up hiring scenario shown to recruiters, not real hiring. The other fixes follow from the prompts' own rules.</p></aside>
     </section>
